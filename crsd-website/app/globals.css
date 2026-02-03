@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+    /* CRSD Brand Identity - Deep & Vibrant */
+    --crsd-black: #0F172A;
+    /* Plus profond que le noir pur */
+    --crsd-dark-gray: #334155;
+    --crsd-light-gray: #F8FAFC;
+
+    /* Brand Accent Colors */
+    --crsd-orange: #F97316;
+    /* Orange vibrant */
+    --crsd-green: #16A34A;
+    /* Vert solide */
+
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-card: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-float: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #ffffff;
+    color: var(--crsd-black);
+    -webkit-font-smoothing: antialiased;
+    /* Rendu de police Apple */
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- TYPOGRAPHY SYSTEM --- */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    letter-spacing: -0.025em;
+    /* Tight tracking = Modern look */
+    font-weight: 800;
+    /* Extra Bold */
+}
+
+.text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(to right, var(--crsd-orange), var(--crsd-green));
+}
+
+/* --- COMPONENT CLASSES --- */
+
+/* Container ultra-large mais centré */
+.container-premium {
+    max-width: 80rem;
+    /* Equivalent à max-w-7xl */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    /* px-6 */
+    padding-right: 1.5rem;
+    width: 100%;
+}
+
+/* Boutons "Architecturaux" */
+.btn-premium {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.875rem 2rem;
+    font-size: 0.875rem;
+    /* 14px */
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: 2px;
+    /* Coins presque carrés pour le côté "Pro" */
+    transition: all 0.2s ease-out;
+}
+
+.btn-premium-primary {
+    background-color: var(--crsd-orange);
+    color: white;
+    box-shadow: 0 4px 14px 0 rgba(249, 115, 22, 0.39);
+}
+
+.btn-premium-primary:hover {
+    transform: translateY(-1px);
+    background-color: #EA580C;
+    /* Darker orange */
+    box-shadow: 0 6px 20px rgba(249, 115, 22, 0.23);
+}
+
+.btn-premium-secondary {
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(4px);
+}
+
+.btn-premium-secondary:hover {
+    background-color: white;
+    color: var(--crsd-black);
+    border-color: white;
+}
+
+/* Cartes avec effet de levitation */
+.card-hover-effect {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid #E2E8F0;
+}
+
+.card-hover-effect:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-float);
+    border-color: var(--crsd-orange);
+}
