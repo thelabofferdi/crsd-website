@@ -1,0 +1,687 @@
+﻿
+
+
+
+
+
+
+Intégrateur de solutions informatiques – télécoms Industrielle – BTP & Services
+
+
+
+
+
+
+
+
+
+
+
+
+
+Septembre2019
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+QUI SOMMES-NOUS ?
+Câblage Réseau service est une entreprise d’intégrateur de solutions informatiques, réseaux, télécoms et industrielles. Elle s’est fixée pour mission, d’accompagner les entreprises privées et les administrations publiques en répondant à leurs besoins informatiques spécifiques, par la fourniture et l’intégration de solutions et services avec un haut niveau de disponibilité et de satisfaction client.
+Nous équipons les entreprises multinationales ainsi que les organisations gouvernementales et les entreprises locales de solutions informatiques et télécoms : équipement matériel, réseaux informatique et télécoms, logiciel sur mesure, progiciel, installation, formation, assistance et maintenance, etc.
+Nos progiciels installés sur un ou plusieurs serveurs centraux multipostes prennent en compte les configurations d’entreprises disposant de plusieurs dépôts, sites et multiples sociétés.
+Le tout, en temps réel, en réseau local ou réseaux étendus et sécurisés via internet VPN (réseau privé virtuel).
+Nous assurons la maintenance préventive et curative de la solution informatique. Nous concevons des progiciels fortement paramétrés pour répondre aux besoins spécifiques de chaque client.
+Câblage réseau service  est une entreprise de solutions informatiques intégrées (notamment ERP, CRM, ECM, Intelligence d’Affaire, de sous-traitance, de télécommunication et divers services.
+Elle a pour capital social de 1 000 000 F CFA, l’entreprise est enregistrée sous le N° RC : CI-ABJ-2019-B-7247 du registre de commerce, le N°CC : 1917565 Q du compte contribuable.
+
+
+
+
+
+
+Engagement
+
+Comme toute entreprise ambitieuse et talentueuse nous savons inspirer confiance à nos partenaires et à notre clientèle en veillant avec un soin particulier au respect de nos engagements
+
+Professionnalisme
+
+Notre expérience est avérée, notre savoir-faire est certain, notre méthode et notre démarche sont éprouvée.
+
+Dynamisme
+
+Nous sommes une entreprise talentueuse, dynamique et audacieuse, capable de s’adapter à un environnement en constante évolution et qui a pour leitmotiv dépassement, projection, innovation.
+
+Proximité
+
+Construire avec l’ensemble de nos clients et partenaires une relation aussi forte que privilégiée par un contact maintenu, une écoute active et une disponibilité sans faille.
+
+Satisfaction client
+
+Toutes nos énergies et ressources sont mises en synergie dans le but ultime d’apporter une réponse mesurée, adaptée et efficace au besoin du client.
+
+
+
+
+
+
+
+
+
+
+ORGANISATION
+
+Les différentes tâches de l’entreprise sont tenues par des personnes talentueuses, professionnelles et dynamiques.
+
+
+
+
+
+Entre outre, C’est composée d'ingénieurs certifiée en Oracle, Cisco et Microsoft.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 	STRATEGIE DE L’ENTREPRISE	
+
+Câblage Réseau service  est une entreprise de services spécialisée dans l’équipement des entreprises et leur service après-vente dans l’esprit de confiance, de performance et compétence.
+A ce titre, nous proposons aux entreprises ainsi qu’aux administrations publiques des solutions informatiques intégrées, industrielles et divers services qui recouvrent
+L’équipement technologique, l’apport de logiciels et progiciels, des formations, ainsi que l’assistance et la maintenance des produits.
+Nos progiciels sont installés sur un ou plusieurs serveurs centraux multipostes prennent en compte les configurations d’entreprises disposant de plusieurs sites ou / et de multiples sociétés. Le tout fonctionne, en temps réel, en réseaux étendus et sécurisés via internet VPN (réseau privé virtuel).
+
+
+
+
+ 	ACTIVITES PRINCIPALES	
+
+Domaines de compétences 1- Solutions d’affaires
+    • Entreprise Ressources Planning(ERP)
+    • Systèmes de gestion des Ressources Humaines
+    • Business Intelligences (BI) & Entreprise Performance Management
+    • Gestion de Contenu d’Entreprise (ECM) : Gestion Électronique des Documents, numérisation et capture de documents, Gestion de contenu sur appareils mobiles, outil de collaboration d’entreprise, etc.
+    • Gestion de la Relation Clients (CRM) : Automatisation de la force de vente, campagnes marketing, service client, outils de recherche et statistiques.
+    2- Solutions technologiques
+        ◦ Les serveurs
+        ◦ Administration système
+        ◦ Virtualisation et Cloud
+        ◦ Solution Haute disponibilité
+        ◦ Solution de Cluster
+        ◦ Solution de sauvegarde (Back up Exe 16)
+        ◦ Sécurité et Firewall
+        ◦ La mise en Réseaux
+    3- Solutions de Collaboration en entreprise
+        ◦ Solution de vidéoconférence
+        ◦ Partage interactif de données
+        ◦ Annotations instantanées
+    4- Solutions de Vidéosurveillance
+Câblage Réseau Service vous propose une surveillance simple et puissante pour :
+        ◦ Sécuriser au mieux votre maison ou vos installations professionnelles en vous installant rapidement le système,
+        ◦ Déployer des caméras IP de manière efficace,
+        ◦ Surveiller tous les recoins via une interface de gestion intuitive et centralisée.
+        ◦ Système d’alarme et protection de biens et matériels.
+
+
+
+    5- Solutions de Systèmes de contrôle d’intrusion / contrôle d’accès, etc.
+        ◦ Contrôler les accès à vos bâtiments et protéger les biens de votre entreprise tout en facilitant la mobilité des employés est notre soucis majeur.
+        ◦ Nos Solutions vous aideront à augmenter le niveau de sécurité dans vos locaux en intégrant la gestion des flux en temps réel.
+        ◦ Les logiciels inclus dans nos solutions assurent la gestion centralisée des accès et une haute sécurité du système
+    6- Domaines des télécommunications & informatiques
+    • Réseau de transmission de données
+        ◦ Installation de pylône et pose d’antenne faisceau hertzien et GSM
+        ◦ Installation de bâtit FH et équipement radio
+        ◦ Interconnexion de sites hétérogènes et distants
+        ◦ Installation de Shelter et autres modules de transmission radio
+        ◦ Déploiement et sécurisation de fibre optique multibrins
+    • Système de commutation
+        ◦ Installation, maintenance et configuration d’autocommutateur
+        ◦ Mise en place de système piloté par PABX
+        ◦ Mise en place d’IPBX et autres solutions intégrées
+        ◦ Mise en place d’un Call Center piloté par un autocom ou système Astérix
+    • Réseau informatique
+        ◦ Câblage entreprise, télécom, résidentiel et industriel
+        ◦ Maintenance sur site
+        ◦ Sécurité et administration système
+        ◦ Configuration de routeur
+        ◦ Mise en place de tout genre de serveurs
+        ◦ Maintenance générale
+
+    7- Domaine industrielle
+    • Electricité
+        ◦ Étude de projets neufs
+        ◦ Mise en conformité
+        ◦ Réalisation coffret électrique
+        ◦ Rénovation systèmes de contrôle-commande
+        ◦ Dépannage
+    • Automatisme
+        ◦ Étude de détails
+        ◦ Étude des réseaux
+        ◦ Architecture automate
+        ◦ Programmation
+        ◦ Réseaux local industrie
+    • Instrumentation
+        ◦ Boucle de régulation
+        ◦ Contrôle instruments
+        ◦ Synchronisation boucle
+        ◦ Sécurité positive
+        ◦ Réglage PID
+    9 – Domaine de Climatisation
+
+        ◦ Installation de tous systèmes de climatisations
+        ◦ Maintenance de systèmes de climatisations toutes marques
+        ◦ Entretien préventif et annuel
+        ◦ Dépannage et remise en service
+        ◦ Mise aux normes
+    10 – Domaine BTP
+        ◦ Génie – civil - Rural
+        ◦ Bâtiment tout corps d’état
+        ◦ Assainissement
+        ◦ Plomberie
+        ◦ Sous - Traitance
+
+
+
+
+
+
+
+ 	SERVICES	
+
+
+    • Études et conseils
+    • Configuration en nos locaux
+    • Installation sur site
+    • Formation sur site ou en nos locaux
+    • Assistance téléphonique
+    • Télémaintenance : connexion à distance par modem, ADSL
+    • Maintenance matérielle sur site ou par échange
+    • Mise à jour des produits
+    • Divers
+
+
+
+
+
+ 	NOS REALISATIONS	
+
+Travaux de câblage informatique, télécoms et téléphonique et de pose coffret informatique. Implémentation de points d’accès et configuration de Switch Cisco Catalyst.
+	
+
+
+
+
+
+
+
+	
+
+
+         
+
+
+
+
+
+
+
+
+
+
+	
+
+
+Travaux de fouille, tranché et construction de chambre télécom
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  NOTRE PORTEFEUILLE D’ACTIVITES	
+
+        ◦ SOLUTIONS TECHNOLOGIQUES
+
+        ◦ SOLUTIONS D’AFFAIRES EN ENTREPRISE
+
+        ◦ SOLUTIONS DE COLLABORATION EN ENTREPRISE
+
+        ◦ SOLUTIONS DE VIDEOSURVEILLANCE
+
+        ◦ SOLUTIONS DE SYSTEMES DE CONTRÔLE D’INTRUSION / CONTRÔLE D’ACCES
+
+        ◦ SOLUTIONS DE SONORISATION, DE TRADUCTION SIMULTANEE ET D’AFFICHAGE
+
+        ◦ NOS SERVICES
+
+        ◦ FOURNITURE DE MATERIELS INFORMATIQUES ET CONSOMMABLES
+
+
+
+
+
+
+
+
+
+
+  Switchs et routeurs
+  Serveurs et Baies de Stockage
+
+				
+
+Gamme de Switchs
+
+Gamme de Switchs AVAYA
+
+Routeurs Cisco
+
+Serveur HP ProLiant DL380 Gen9 V3
+Serveur de Stockage de
+
+  Rack, Coffrets informatiques, Cordons, Jarretières, Tiroirs Optiques
+
+
+
+
+
+Nos coffrets informatiques
+
+  Câblage réseaux informatiques
+
+
+
+
+
+ Equipements d’interconnexion
+
+
+
+
+
+
+Câblage Réseau Service vous offre une prestation de certification réseau cuivre et fibre optique avec des équipements modernes
+
+Pour éviter les pannes de réseau et l’interruption des communications, Câblage Réseau Service vous offre des alternatives de réseaux fiables dont vous avez besoin.
+
+    • Améliorez votre performance, augmentez le débit et la qualité d'expérience de vos utilisateurs tout en réduisant vos coûts de mise en réseau avec SILVER PEAK.
+
+    • Faites l’expérience de l’optimisation de votre bande passante et de la haute disponibilité réseau avec SILVER PEAK
+
+    • SILVER PEAK Réalise l’interconnexion des sites distants en gardant une gestion centralisée et une vue sur l’ensemble du réseau et les lignes spécialisées existantes,
+
+    • Avec SILVER PEAK, optimisez vos lignes spécialisées existantes
+
+
+
+
+
+
+  Sécurité
+
+
+
+Nos solutions vous assurent une longueur d’avance sur les menaces potentielles de votre environnement technique.
+
+    • Assurez l'authentification des utilisateurs et le Chiffrement des données pour un niveau de sécurité et de capacité d'administration supérieure.
+    • Possibilité de centraliser le suivi de toutes ces données permet de contrôler les tendances de sécurité et prévenir les dangers.
+
+
+
+
+
+
+
+ 	NOS SOLUTIONS D’AFFAIRES EN ENTREPRISE	
+
+
+
+
+
+
+
+
+T-BI
+T- Helpdesk	T-Monitoring
+		
+
+
+
+
+
+
+
+
+
+
+
+T-PGI
+
+T-ALFRESCO	T-CRM
+
+  
+
+
+
+
+ 	SOLUTIONS DE COLLABORATION EN ENTREPRISE	
+
+
+
+  Solutions de Visioconférence + partage interactif de données + Annotations instantanées
+	 
+
+
+ 	SOLUTIONS DE VIDEOSURVEILLANCE	
+
+
+
+
+
+   SOLUTIONS DE SYSTEME DE CONTRÔLE D’INTRUSION / CONTRÔLE	
+
+
+
+
+
+
+Contrôle d’accès Biométrie		Intelligent Access Reader ST-680	Contrôler les accès à vos bâtiments et
+protéger les biens de votre entreprise tout en facilitant la mobilité des employés est notre soucis majeur.
+Nos Solutions vous aideront à augmenter le niveau de sécurité dans vos locaux en intégrant la gestion des flux en temps réel.
+Les logiciels inclus dans nos solutions assurent la gestion centralisée des accès et une haute sécurité du système
+
+
+
+
+
+	FEATURES BIO 78AE
+/G
+BIO 78 Optical sensor Stores 3,000 tamplates
+and 100,000 transactions Fingerprint and / or in Integrated proximity or smart card reader Built in RS 232 / 485, TCP/IP port
+Multi language support ( English, Arabic)				
+					ST-680
+Em Card
+16x2 Standard LCD TCP/IP, RS 232, RS-485
+Card, password, Card + password 12V 1A 1.8W
+118 Ma	
+				
+RFID Standalone Access Control Unit ST-690	
+	FEATURES BIO-180
+High Quality BIO-180 fingerprint sensor 2200 template
+50000 transactions
+50 time zones, 5 groups
+and 10 unlock
+combinaisons
+Tamper-proof switch & alam outputs
+TCP/IP, serial & wiegand interfaces				
+				
+	ST-690
+ID card capacity 30000
+TCP/IP, RS232 / 485,
+USB-Hort
+3rd party electric look, door sensor, Exit button, Alarm, Door
+Input / Output 12V, 800g, LCD	
+
+
+
+
+
+
+
+
+
+  Solution de sonorisation professionnelle
+
+
+
+Pour vos conférences, congrès, conventions, et réunions, Câblage Réseau Service conçoit et dimensionne un système de sonorisation professionnelle adapté à vos besoins et à votre environnement (salles de conférence et de réunion, amphithéâtres, etc.)
+
+Câblage Réseau Service propose toute une gamme de produits modernes :
+Interfaces vidéo- informatiques, sélecteurs, systèmes de contrôle configurable, distributeurs amplificateurs, haut- parleurs, mixeurs, microphones, câbles, équipements de contrôle faciles à installer et simples à utiliser.
+
+Téléphone de conférence Avaya	Amplificateurs HPA Enregistreur conférence
+
+Salle de conférenc	Salle de réunion
+
+
+
+
+
+
+
+
+
+
+
+Nous vous offrons des Systèmes de Sécurité incendie complets, des Solutions intelligentes et des systèmes innovants adaptés à toutes les exigences et besoins.
+Du plus petit au plus grand, du plus simple au plus complexe, Nos solutions peuvent être facilement étendues et adaptées atout type de bâtiment.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Contrôler les accès à vos bâtiments et protéger les biens de votre entreprise tout en facilitant la mobilité des employés est notre soucis majeur.
+Nos Solutions vous aideront à augmenter le niveau de sécurité dans vos locaux en intégrant la gestion des flux en temps réel.
+Les logiciels inclus dans nos solutions assurent la gestion centralisée des accès et une haute sécurité du système
+
+
+
+
+
+
+
+
+
+
+
+
+ 	NOS SERVICES	
+
+
+Votre métier évolue-t-il en permanence ?
+
+La performance de votre système d’informatiques dit-elle s’adapter pour mieux atteindre vos objectifs ?
+
+Nous avons les solutions qu’il vous faut à travers nos prestations de services informatiques, télécoms, industriel, de conseil et d’intégration.
+
+
+ 	Ingénierie			Conseil			Audit	
+
+Ensemble, nous contribuerons à organiser, faciliter et optimiser la collaboration entre vos différents services et vos solutions informatiques.
+
+
+
+
+
+
+ 	FOURNITURE MATERIELS INFORMATIQUES DE BUREAU	
+
+
+Câblage Réseau Service assure votre fourniture de matériels informatiques en toute sureté. Pour votre confort au bureau et vous fournit du matériel informatique de qualité et issu de plusieurs constructeurs :
+  Postes de travail, Ordinateurs portables
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Imprimantes - cartouches d’encres – toners
+
+
+
+
+   Câblage Réseau service vous propose la location de photocopieur numérique qui n’engendre aucun frais dans sa mise en œuvre et seul Câblage Réseau Service finance la totalité du projet.
+
+
+
+
+
+  Téléphone Wifi, Numérique, IP Professionnels de bureau
+
+
+Téléphones Wifi pour plus de mobilité en entreprise
+
+
+
+Téléphones IP Professionnels CISCO & AVAYA de dernière génération
+
+
+  Casques sans fils pour téléphones de bureau, pour ordinateur, smartphone et tablettes
+
+
+
+
+
+
+ 	Nos références	
+
+
+
+
+
+
+ 	Nos Partenaires	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MERCI
+DE NOUS FAIRE CONFIANCE
+Le Directeur General
+
+Zokouri Betro Jean Louis
+
+
+
+
+
+
+
+
+
+FIN
